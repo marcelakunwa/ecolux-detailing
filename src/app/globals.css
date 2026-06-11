@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background: #1A1A1A;
+  --foreground: #FFFFFF;
+  --matte-black: #1A1A1A;
+  --deep-black: #111111;
+  --gold: #C9A84C;
+  --silver: #C0C0C0;
+  --eco-green: #4CAF50;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', sans-serif;
+}
+
+.brand-display {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+}
+
+.brand-gold {
+  color: var(--gold);
+}
+
+.brand-silver {
+  color: var(--silver);
+}
+
+.brand-eco {
+  color: var(--eco-green);
+}
