@@ -140,7 +140,7 @@ export default function BookingForm() {
                 <label className="block text-white font-semibold mb-2">Service *</label>
                 <select
                   name="service"
-                  value={formData.service}
+                  value={formData.service ?? ""}
                   onChange={handleChange}
                   className={inputClassName}
                 >
